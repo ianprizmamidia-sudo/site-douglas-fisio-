@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-paper: #faf9f6;
+  --color-mist: #f2f6f4;
+  --color-teal-primary: #0e5a52;
+  --color-teal-deep: #093a35;
+  --color-emerald-accent: #1ecb7f;
+  --color-gold-accent: #c8a96a;
+  --color-slate-body: #475569;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+    background-color: #ffffff;
+    color: #0e5a52;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  .font-display {
+    font-family: var(--font-serif);
+    letter-spacing: -0.02em;
+  }
+}
+
+@keyframes girar {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes careMarquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.texto-circular-spin {
+  animation: girar 14s linear infinite;
+  transform-origin: center;
+}
+
+.care-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: careMarquee 42s linear infinite;
+  will-change: transform;
+}
+
+.care-marquee-wrapper:hover .care-marquee-track,
+.care-marquee-wrapper[data-paused="true"] .care-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .texto-circular-spin {
+    animation: none;
+  }
+  .care-marquee-track {
+    animation: none;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

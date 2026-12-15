@@ -1,11 +1,26 @@
-<div align="center">
+# Edberg N. Almeida — Fisioterapia Domiciliar (Deploy na Vercel)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Esta pasta (`vercel-deploy`) contém todos os arquivos completos do projeto prontos para deploy na **Vercel** (React + Vite + Tailwind CSS).
 
-  <h1>Built with AI Studio</h2>
+## Opção 1: Deploy rápido pelo GitHub + Vercel (Recomendado)
+1. Suba o conteúdo desta pasta `vercel-deploy` para um repositório no GitHub (ou use a raiz do projeto).
+2. Acesse [vercel.com/new](https://vercel.com/new) e importe o repositório.
+3. A Vercel detectará automaticamente pelo `vercel.json`:
+   - **Framework Preset:** `Vite`
+   - **Build Command:** `npm run build`
+   - **Output Directory:** `dist`
+4. Clique em **Deploy**. Nenhuma variável de ambiente é necessária.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Opção 2: Deploy direto pela linha de comando (Vercel CLI)
+Dentro desta pasta, execute:
+```bash
+npm install
+npx vercel --prod
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Build local (opcional)
+```bash
+npm install
+npm run build
+```
+O site compilado será gerado na pasta `dist/`.
