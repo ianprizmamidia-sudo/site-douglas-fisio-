@@ -6,7 +6,7 @@ export function Hero() {
   return (
     <section
       id="inicio"
-      className="relative bg-[#093A35] text-white overflow-x-clip lg:min-h-[680px] lg:h-[calc(100vh-16px)] lg:max-h-[860px] flex flex-col justify-between"
+      className="relative bg-[#093A35] text-white overflow-hidden lg:min-h-[680px] lg:h-[calc(100vh-16px)] lg:max-h-[860px] flex flex-col justify-between"
     >
       {/* Desktop-ONLY True Full-Bleed 16:9 Hero Image Layer (Douglas framed right, clear dark-teal left area) */}
       <div className="hidden lg:block absolute inset-0 overflow-hidden pointer-events-none">
@@ -24,7 +24,7 @@ export function Hero() {
       </div>
 
       {/* Hero Copy Container */}
-      <div className="relative z-10 max-w-7xl w-full mx-auto px-5 sm:px-8 pt-22 sm:pt-24 lg:pt-24 lg:pb-20 flex-1 flex flex-col justify-center">
+      <div className="relative z-10 max-w-7xl w-full mx-auto px-5 sm:px-8 pt-22 sm:pt-26 lg:pt-24 lg:pb-20 flex-1 flex flex-col justify-center">
         <div className="max-w-[38rem] xl:max-w-[42rem] mx-auto lg:mx-0 text-center lg:text-left">
           <p className="text-[11px] sm:text-[13px] font-semibold tracking-[0.15em] uppercase text-[#1ECB7F] mb-3.5">
             {CONTACT.specialty}
@@ -72,24 +72,36 @@ export function Hero() {
         </div>
       </div>
 
-      {/* Mobile-ONLY Vertical Hero Photo (Clean framing, full head & face visible, zero clipping) */}
-      <div className="lg:hidden relative w-full bg-[#093A35] mt-5">
-        <div className="relative w-full max-w-[520px] mx-auto overflow-hidden">
-          <img
-            src="/assets/aistudio/Man_looking_at_camera_9dafb6dd_531c34fc.jpg"
-            alt="Douglas Leão, Fisioterapeuta e Osteopata, sorrindo de jaleco verde-petróleo em clínica"
-            referrerPolicy="no-referrer"
-            className="w-full aspect-[4/4.3] object-cover object-[50%_88%] block"
-          />
-          <div
-            className="pointer-events-none absolute inset-x-0 top-0 h-14 bg-gradient-to-b from-[#093A35] via-[#093A35]/45 to-transparent"
-            aria-hidden="true"
-          />
-        </div>
+      {/* Mobile-ONLY (< sm): Full-width seamless portrait photo */}
+      <div className="sm:hidden relative w-full bg-[#093A35] mt-6 overflow-hidden">
+        <img
+          src="/assets/aistudio/Man_looking_at_camera_9dafb6dd_531c34fc.jpg"
+          alt="Douglas Leão, Fisioterapeuta e Osteopata, sorrindo de jaleco verde-petróleo em clínica"
+          referrerPolicy="no-referrer"
+          className="w-full h-[430px] object-cover object-[50%_76%] block select-none"
+        />
+        <div
+          className="pointer-events-none absolute inset-x-0 top-0 h-14 bg-gradient-to-b from-[#093A35] via-[#093A35]/45 to-transparent"
+          aria-hidden="true"
+        />
       </div>
 
-      {/* Curved Architectural Divider: placed cleanly below mobile photo, overlapping bottom edge on desktop */}
-      <div className="relative lg:absolute lg:bottom-0 lg:inset-x-0 z-10">
+      {/* Tablet-ONLY (sm..md): Full-width 16:9 clinic & portrait photo with zero side gaps */}
+      <div className="hidden sm:block lg:hidden relative w-full bg-[#093A35] mt-6 overflow-hidden">
+        <img
+          src="/assets/aistudio/Man_posing_for_physiotherapy_web__f692fd2f_f930a4b1.jpg"
+          alt="Douglas Leão, Fisioterapeuta e Osteopata, sorrindo de jaleco verde-petróleo em clínica moderna"
+          referrerPolicy="no-referrer"
+          className="w-full aspect-[16/9] max-h-[540px] object-cover object-[80%_14%] block select-none"
+        />
+        <div
+          className="pointer-events-none absolute inset-x-0 top-0 h-12 bg-gradient-to-b from-[#093A35] via-[#093A35]/45 to-transparent"
+          aria-hidden="true"
+        />
+      </div>
+
+      {/* Curved Architectural Divider anchored directly over bottom edge of hero across ALL viewports (zero bottom green strip) */}
+      <div className="absolute -bottom-px inset-x-0 z-10 pointer-events-none">
         <CurvedSectionDivider
           topBg="transparent"
           bottomBg="#FAF9F6"
