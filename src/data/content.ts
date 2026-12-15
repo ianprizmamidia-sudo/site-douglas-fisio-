@@ -16,10 +16,10 @@ export const CONTACT = {
   whatsappPresencialFormatted: '(82) 99813-2482',
   whatsappPresencialUrl:
     'https://wa.me/5582998132482?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta%20presencial%20em%20Arapiraca.',
-  whatsappOnlineNumber: '5587991331111',
-  whatsappOnlineFormatted: '(87) 99133-1111',
+  whatsappOnlineNumber: '558287331448',
+  whatsappOnlineFormatted: '(82) 8733-1448',
   whatsappOnlineUrl:
-    'https://wa.me/5587991331111?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20saber%20como%20funciona%20o%20atendimento%20online.',
+    'https://wa.me/558287331448?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20saber%20como%20funciona%20o%20atendimento%20online.',
   instagramUrl: 'https://www.instagram.com/douglasleaofisio/',
   instagramHandle: '@douglasleaofisio',
   googleBusinessName: 'Douglas Leão Fisioterapeuta - Osteopatia',
@@ -265,7 +265,7 @@ export const FAQ_ITEMS = [
   {
     question: 'Como funciona o atendimento online e quem pode fazer?',
     answer:
-      'O atendimento online é aberto para pacientes de todo o Brasil e até do exterior. Antes da consulta, realizamos uma triagem minuciosa para confirmar se o seu caso é elegível ao formato online. Depois, seguimos com questionários pré-avaliativos, teleconsulta detalhada, testes guiados por vídeo, plano personalizado por e-mail/WhatsApp e exercícios em casa no seu ritmo. Informações pelo WhatsApp (87) 99133-1111.',
+      'O atendimento online é aberto para pacientes de todo o Brasil e até do exterior. Antes da consulta, realizamos uma triagem minuciosa para confirmar se o seu caso é elegível ao formato online. Depois, seguimos com questionários pré-avaliativos, teleconsulta detalhada, testes guiados por vídeo, plano personalizado por e-mail/WhatsApp e exercícios em casa no seu ritmo. Informações pelo WhatsApp (82) 8733-1448.',
   },
   {
     question: 'O que diferencia a abordagem do Dr. Douglas Leão?',
@@ -280,7 +280,7 @@ export const FAQ_ITEMS = [
   {
     question: 'Qual WhatsApp devo usar para agendar?',
     answer:
-      'Há dois canais dedicados para agilizar seu atendimento: para consulta presencial em Arapiraca, use o (82) 99813-2482; para atendimento online, use o (87) 99133-1111.',
+      'Há dois canais dedicados para agilizar seu atendimento: para consulta presencial em Arapiraca, use o (82) 99813-2482; para atendimento online, use o (82) 8733-1448.',
   },
   {
     question: 'Como acompanho conteúdos e orientações do Dr. Douglas?',
